@@ -1,0 +1,416 @@
+
+.center_content {min-height
+: 100vh;width
+: 100%;padding
+: 10px 0 20px 0;position
+: relative;background
+: #fff;height
+: auto;}
+
+.center_info_box,.no-login{
+            padding
+:20px 10px 20px 0;
+                margin
+:6px 12px 0 12px;
+                border-color
+:#b7d573;
+                align-items
+:flex-start;
+                display
+:flex;
+                align-content
+:flex-start;
+                border-radius
+:4px;
+                background
+:#fff;
+                border-width
+:1px 1px 10px 1px;
+                width
+:calc(100% - 24px);
+                position
+:relative;
+                border-style
+:solid;
+                height
+:auto;
+    }
+.left{
+    padding
+:0;
+    margin
+:0;
+    align-items
+:center;
+    text-align
+:left;
+    flex
+:1;
+    display
+:block;
+    width
+:60%;
+    height
+:auto;
+}
+.left-img{
+width
+:60px;
+margin
+:0 0 5px 0;
+border-radius
+:6px;
+height
+:60px;
+}
+.avatar_Box{
+    width
+:30%;
+    align-items
+:center;
+    flex-direction
+:column;
+    display
+:flex;
+    height
+:auto;
+}
+
+.left-desc-box{
+    width
+:auto;
+    padding
+:0 5px 5px 10px;
+}
+
+.username{
+    width
+:100%;
+    text-align
+:center;
+}
+.balance{
+    width
+:100%;
+    line-height
+:24px;
+    font-size
+:14px;
+    color
+:#333;
+}
+.integral_center{
+    width
+:100%;
+    line-height
+:24px;
+    font-size
+:14px;
+    color
+:#333;
+}
+.right{
+    margin
+:0 5px 0 5px;
+    align-items
+:center;
+    top
+:10px;
+    display
+:flex;
+    width
+:52px;
+    position
+:absolute;
+    right
+:0;
+    justify-content
+:center;
+    height
+:auto;
+}
+.right_icon{
+    border
+:0;
+    width
+:42px;
+    line-height
+:42px;
+    font-size
+:42px;
+    color
+:#333;
+    border-radius
+:0;
+}
+.noLogin{
+    padding
+:0;
+    align-items
+:center;
+    color
+:#333;
+    text-align
+:center;
+    display
+:flex;
+    width
+:100%;
+    font-size
+:20px;
+    justify-content
+:center;
+    height
+:150px;
+}
+.orderBox{
+    border-radius
+:10px;
+    padding
+:0;
+    margin
+:12px 12px 12px 12px;
+    background
+:none;
+    width
+:calc(100% - 24px);
+}
+.orderTitle{
+    padding
+:0;
+    color
+:#b2a4ec;
+    background
+:none;
+    font-weight
+:bold;
+    font-size
+:22px;
+    line-height
+:60px;
+    text-align
+:left;
+}
+.orderList{
+    padding
+:12px;
+    margin
+:0;
+    background
+:#fff;
+    display
+:flex;
+    width
+:100%;
+    justify-content
+:space-between;
+    align-items
+:center;
+    box-sizing
+:border-box;
+}
+.orderView {
+    flex-direction
+:column;
+    display
+:flex;
+    width
+:calc(100% / 5);
+    align-items
+:center;
+}
+.orderIcons {
+    border-radius
+:10px;
+    padding
+:10px 0;
+    background
+:none;
+    display
+:flex;
+    width
+:48px;
+    justify-content
+:center;
+    align-items
+:center;
+    height
+:48px;
+}
+.orderName {
+    padding
+:6px 0 0;
+    width
+:100%;
+    font-size
+:12px;
+    text-align
+:center;
+}
+.orderIcons-iconfont{
+    color
+:#b2a4ec;
+    font-size
+:48px;
+}
+.center_icons {
+    border
+:0;
+    width
+:42px;
+    line-height
+:42px;
+    font-size
+:42px;
+    color
+:#333;
+    border-radius
+:0;
+}
+.list_box_center{
+    padding
+:20px 2px 10px 2px;
+    margin
+:20px 12px 12px 12px;
+    border-color
+:#b7d573;
+    border-radius
+:4px;
+    flex-wrap
+:wrap;
+    background
+:#fff;
+    border-width
+:1px 1px 10px 1px;
+    display
+:flex;
+    width
+:calc(100% - 24px);
+    border-style
+:solid;
+    height
+:auto;
+}
+.menuw{
+    width
+:100%;
+}
+.passwordInput {
+background: #eee;
+margin: 0 0 10px;
+padding: 0 10px;
+
+height: 36px;
+line-height: 36px;
+font-size: 14px;
+}
+.list_item_center{
+padding
+:5px 10px 5px 10px;
+
+border-color
+:#eee;
+
+margin
+:0 10px 5px;
+
+align-items
+:center;
+
+border-radius
+:0px;
+
+border-width
+:0 0 0px 0;
+
+background
+:#fff;
+
+display
+:flex;
+
+width
+:100%;
+
+border-style
+:solid;
+
+height
+:auto;
+
+box-sizing: border-box;
+}
+.list-img{
+    width
+:32px;
+    line-height
+:32px;
+    font-size
+:32px;
+    color
+:#b7d573;
+}
+.list-text{
+    padding
+:0 10px 0 10px;
+    color
+:#515151;
+    text-align
+:left;
+    flex
+:1;
+    width
+:100%;
+    line-height
+:24px;
+    font-size
+:14px;
+}
+.list-icon{
+    width
+:14px;
+    line-height
+:14px;
+    font-size
+:14px;
+    color
+:#999;
+}
+.second-icon{
+    width
+:14px;
+    line-height
+:14px;
+    font-size
+:14px;
+    color
+:#999;
+}
+.second-box{
+    border
+:0px solid #eee;
+    width
+:calc(100% - 24px);
+    margin
+:0 12px 20px 12px;
+    border-radius
+:4px;
+    background
+:#fff;
+}
+.second-text{
+    padding
+:0 10px 0 10px;
+    color
+:#333;
+    text-align
+:center;
+    flex
+:1;
+    width
+:100%;
+    line-height
+:50px;
+    font-size
+:14px;
+}

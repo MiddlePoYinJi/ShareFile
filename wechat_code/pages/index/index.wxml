@@ -1,0 +1,86 @@
+<view class="index-container">
+<view class="content">
+
+
+<swiper indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#b7d57330'   indicator-active-color="#b7d573"   autoplay="{{true}}"  circular="{{true}}">
+<swiper-item class="swiper-item"  wx:for="{{swiperList}}" wx:if="{{index<=2}}" wx:key="index"     >
+<image src="{{item.img}}" mode="aspectFill"   class="swiper-img" bind:tap="onSwiperTap" data-item="{{item}}" ></image>
+</swiper-item>
+</swiper>
+<web-view  wx:if="{{swiperUrl}}" src="{{swiperUrl}}"></web-view>
+<!-- 菜单栏menu -->
+<view wx:if="{{true}}"   class="grid-box">
+<view wx:for="{{frontMenuList}}" wx:key="index" class="grid-box-item">
+<view wx:if="{{item.child.length >1}}" data-item="{{item}}" bind:tap="selectTap">
+<text class="iconfont {{item.fontClass}} grid-icon" />
+<text class="item-munu">{{item.menu}}</text>
+</view>
+
+<view wx:else="" data-item="{{item}}" bind:tap="menuTap">
+<text class="iconfont {{item.fontClass}} grid-icon" />
+<text class="item-munu">{{item.menu}}</text>
+</view>
+
+</view>
+
+
+
+
+</view>
+
+
+
+
+<view>
+
+</view>
+
+<!-- 商品推荐 -->
+<!-- 新闻资讯 -->
+<view wx:if="{{false && 1 == 3}}" class="idea newsIdea" >
+<view  class="news-box1"></view>
+<view  class="news-box2"></view>
+<view class="news-box3"></view>
+<view  class="news-box4"></view>
+</view>
+<view class="news_box_news">
+
+
+<view class="news-title-box">
+<view class="news-title-text">系统公告</view>
+<text class="news-title-more" bind:tap="toNewsList">更多</text>
+</view>
+<!--  默认样式1ok,2ok,3ok,4ok-->
+
+<!--  默认样式5ok-->
+
+<!--  默认样式6ok-->
+
+<!--  默认样式7ok-->
+
+
+
+<!--  默认样式8ok-->
+
+<view class="news-list-box">
+<view  wx:for="{{newsList}}" class="news-list-item" bind:tap="toNewsDetail" data-id="{{item.id}}" wx:key="index">
+<view class="num">
+<view style="width: 100%;height: 100%;position: absolute;left: 0;top: 0;" :style="{transform: 'rotate('+(-index*60)+'deg)'}" class="dian">
+<view class="dian"></view>
+</view> {{ index + 1 < 10 ? '0'+(index+1) : index+1 }}
+</view>
+<view class="item-list-body">
+<view class="list-item-title">{{item.title}}</view>
+<view class="list-item-introduction">{{item.introduction}}</view>
+</view>
+
+</view>
+</view>
+
+
+</view>
+
+
+
+</view>
+</view>

@@ -1,0 +1,18 @@
+<view class="detail-container" >
+    <view class="content_detail" bind:tap="authTap">
+        <view class="detail-box">
+                    <view class="detail-item-box">
+                        <view class="detail-item-label">商品分类：</view>
+                                                <view class="detail-item-text">{{detailList.shangpinfenlei}}</view>
+                    </view>
+                                                                                                            
+                    </view>
+
+        <view class="operate-box">
+                                                                                                                                                                                                            
+            
+        </view>
+    </view>
+
+
+</view>

@@ -1,0 +1,17 @@
+<view class="pay-container">
+
+    <view class="pay-content">
+
+        <radio-group class="pay-list" bindchange="payTap" value="{{defaultSel}}" class="radio-box">
+            <view class="pay-item" style="background: {{item.color}};margin: 0 0 10px 0;border-radius: 5px;width: 100%;" wx:for="{{list}}" wx:key="index">
+                <view style="display: flex;align-items: center;">
+                    <image class="img" mode="aspectFit" src="{{item.url}}"></image>
+                    <text style="font-size: 16px;font-weight: 700;color: #FFD;margin: 0 0 0 10px;">{{item.label}}</text>
+                </view>
+                <radio value="{{item.value}}" checked="{{item.value==defaultSel}}" > </radio>
+            </view>
+        </radio-group>
+        <button type="primary" style="margin-top: 20rpx;color: white;background:#B7D573;width: 100%;" bind:tap="onPageTap" data-url="recharge">确定</button>
+
+    </view>
+</view>

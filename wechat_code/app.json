@@ -1,0 +1,112 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/login/login",
+    "pages/forget/forget",
+  "pages/yonghu/register",
+
+  "pages/shop-order/orders-confirm",
+  "pages/shop-order/orders-list",
+  "pages/shop-order/logistics",
+  "pages/shop-recharge/recharge",
+  "pages/shop-cart/shop-cart",
+  "pages/shop-recharge/pay-confirm",
+  "pages/shop-recharge/vip-payconfirm",
+  "pages/shop-recharge/vip-paysuccess",
+  "pages/address/list",
+  "pages/address/detail",
+    "pages/user-info/user-info",
+    "pages/reply/reply",
+    "component/dateTimePicker/dateTime",
+    "component/timetable/timetable",
+    "component/com-date/com-date",
+    "component/com-editor/com-editor",
+    "component/comment-item/comment-item",
+    "component/com-popup/com-popup",
+    "component/com-video/com-video",
+    "component/com-manySel/com-manySel",
+    "component/tree-menu/tree-menu",
+    "component/musicPlayer/musicPlayer",
+
+
+  "pages/news/detail",
+  "pages/news/list",
+  "pages/yonghu/detail",
+  "pages/yonghu/update-and-add",
+  "pages/yonghu/list",
+  "pages/shangpinfenlei/detail",
+  "pages/shangpinfenlei/update-and-add",
+  "pages/shangpinfenlei/list",
+  "pages/ershouwupin/detail",
+  "pages/ershouwupin/update-and-add",
+  "pages/ershouwupin/list",
+
+  "pages/storeup/list",
+  "pages/discussershouwupin/detail",
+  "pages/discussershouwupin/update-and-add",
+  "pages/discussershouwupin/list",
+    "pages/center/center"
+  ],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的"
+    },
+    "scope.getFuzzyLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的"
+    },
+    "scope.getLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的"
+    }
+  },
+  "requiredPrivateInfos": [ "chooseLocation","getLocation"],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "Weixin",
+    "navigationBarTextStyle": "black"
+  },
+
+  "tabBar": {
+    "selectedColor": "#33a3dc",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/tabs/1/index.png",
+        "selectedIconPath": "static/tabs/1/index1.png",
+        "text": "首页"
+      },
+
+
+
+
+  {
+  "pagePath": "pages/ershouwupin/list",
+    "iconPath": "/static/tabs/1/icon1.png",
+    "selectedIconPath": "/static/tabs/1/icon1_act.png",
+      "text": "二手物品"
+  },
+
+
+
+
+  {
+    "pagePath": "pages/shop-cart/shop-cart",
+    "iconPath": "static/tabs/1/cart.png",
+    "selectedIconPath": "static/tabs/1/cart1.png",
+    "text": "购物车"
+  },
+
+
+
+
+{
+"pagePath": "pages/center/center",
+"iconPath": "static/tabs/1/mine.png",
+"selectedIconPath": "static/tabs/1/mine1.png",
+"text": "我的"
+}
+
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

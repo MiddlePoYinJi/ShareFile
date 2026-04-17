@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+  },
+  "navigationBarTitleText": "系统公告",
+  "navigationBarBackgroundColor":"#B7D573",
+  "navigationBarTextStyle": "white"
+}

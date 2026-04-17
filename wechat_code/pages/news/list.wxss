@@ -1,0 +1,92 @@
+@import "/static/iconfig/font/iconfont.wxss";
+
+.list_news_box{
+min-height
+:100vh;
+width
+:100%;
+padding
+:12px;
+position
+:relative;
+background
+:#fff;
+height
+:auto;
+}
+.search_news_box{
+min-height
+:50px;
+padding
+:0 5px 0 5px;
+margin
+:0 0 10px 0;
+align-items
+:center;
+display
+:flex;
+width
+:calc(100% - 60px);
+position
+:relative;
+justify-content
+:space-between;
+}
+.search_news_item_box{
+border
+:0px solid #dddddd;
+margin
+:0 5px 0 5px;
+color
+:#333333;
+align-items
+:center;
+border-radius
+:20px;
+flex
+:1;
+background
+:#b7d57350;
+display
+:flex;
+line-height
+:32px;
+font-size
+:14px;
+height
+:32px;
+}
+.icons_news {
+}
+.search_news_item_input{
+width
+:100%;
+background
+:none;
+height
+:100%;
+}
+.searchBtn_news{
+border
+:0px solid #dddddd;
+padding
+:0 15px 0 15px;
+margin
+:0 5px 0 5px;
+border-radius
+:20px;
+background
+:#b7d573;
+font-size
+:14px;
+line-height
+:32px;
+min-width
+:60px;
+height
+:32px;
+}
+
+
+
+

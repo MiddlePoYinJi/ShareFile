@@ -1,0 +1,12 @@
+<view class="content">
+    <view wx:if="{{!changeSuccess}}">
+        <view class="uni-form-item uni-column">
+            <input model:value="{{money}}" type="number" class="uni-input" name="" placeholder="请填写充值数额" />
+        </view>
+        <button type="primary" style="background:  #B7D573;font-size: 36rpx;color: white;" bindtap="onResetPass">提交</button>
+    </view>
+    <view wx:if="{{changeSuccess}}">
+        <view class="text-reset">充值成功！感谢您的支持，祝您使用愉快！</view>
+        <button type="primary"  style="background:  #B7D573;font-size: 36rpx;color: white;" bindtap="back">返回</button>
+    </view>
+</view>

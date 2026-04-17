@@ -1,0 +1,84 @@
+<view class="goodsClassify-container ">
+<view class="list-box">
+<view class="search">
+
+<view class="search-inp-box">
+<text class="iconfont icon-sousuo1"></text>
+<input class="search-input" model:value="{{shangpinmingcheng}}" type="text" id=""
+placeholder="商品名称"/>
+</view>
+<view class="searchBtn" bind:tap="search">搜索</view>
+
+</view>
+<div style="display: flex;" class="sort_box">
+<view bind:tap="sortClick" data-info="price" class="price_box">
+<image wx:if="{{sortType!='price' }}" src="../../static/sortImg/sortDefault.png"
+mode="aspectFill" class="price_icon" style="width: 16px;height: 16px;"></image>
+<image wx:if="{{sortType=='price'&& sortOrder=='desc'}}" src="../../static/sortImg/desc.png"
+mode="aspectFill" style="width: 16px;height: 16px;"></image>
+<image wx:if="{{sortType=='price'&&sortOrder=='asc' }}" src="../../static/sortImg/asc.png"
+mode="aspectFill" style="width: 16px;height: 16px;"></image>
+<span class="price_text">  价格</span>
+</view>
+<view bind:tap="sortClick" data-info="storeupNumber" class="storeup_box">
+<image class="storeup_icon" wx:if="{{sortType!='storeupNumber'}}"
+src="../../static/sortImg/sortDefault.png" mode="aspectFill"
+style="width: 16px;height: 16px;"></image>
+<image wx:if="{{sortType=='storeupNumber' &&sortOrder=='desc'}}"
+src="../../static/sortImg/desc.png" mode="aspectFill"
+style="width: 16px;height: 16px;"></image>
+<image wx:if="{{sortType=='storeupNumber' &&sortOrder=='asc'}}"
+src="../../static/sortImg/asc.png" mode="aspectFill"
+style="width: 16px;height: 16px;"></image>
+<span class="storeup_text"> 收藏数</span>
+</view>
+</div>
+<view class="categoryFlag-box">
+<scroll-view scroll-x="true" class="silder">
+<view class="tab {{activeIndex == index ? 'active_tab' : ''}}"
+wx:for="{{silderList}}" wx:key="index" bindtap="handleTabClick"
+data-index="{{index}}" data-shangpinfenlei
+      ="{{item.shangpinfenlei}}">
+{{item.shangpinfenlei}}
+</view>
+</scroll-view>
+
+    <view class="goodsList-box">
+        <!-- 样式1,2ok -->
+<view class="goods-item" bind:tap="detailBtn" data-item="{{item}}" wx:for="{{goodsListData}}" wx:key="index">
+<image class="goods-img" bind:tap="detailBtn" data-item="{{item}}" src="{{baseURL+item.waiguan}}" mode="aspectFill"/>
+<view class="goods-title" bind:tap="detailBtn" data-tableName="ershouwupin" data-id="{{item.id}}">{{item.shangpinmingcheng}}</view>
+<view class="goods-title" bind:tap="detailBtn" data-tableName="ershouwupin" data-id="{{item.id}}">具体材质:{{item.juticaizhi}}</view>
+<view class="price" bind:tap="detailBtn" data-item="{{item}}">
+￥{{item.price}}
+</view>
+
+<view class="operate-box" wx:if="{{userid}}">
+<view bind:tap="editBtn" class="edit-box" wx:if="{{editAuth}}">
+<text class="iconfont icon-xiugai1 edit-icons"></text>
+<text data-item="{{item}}" class="edit-text">修改</text>
+</view>
+<view wx:if="{{delAuth}}" class="delete-box" catchtap="deletetap">
+<text class="iconfont icon-shanchu1 del-icons"></text>
+<text data-id="{{item.id}}" bind:tap="deleteBtn" class="del-text">删除</text>
+</view>
+</view>
+</view>
+<!-- 样式3ok -->
+
+<!-- 样式5ok -->
+    </view>
+
+
+<button class="add-btn" wx:if="{{addAuth}}" bind:tap="addTap">新增</button>
+
+
+</view>
+
+
+<!-- 新闻 -->
+
+
+
+</view>
+</view>

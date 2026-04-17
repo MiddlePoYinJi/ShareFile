@@ -1,0 +1,21 @@
+<view class="content">
+    <view class="list_news_box">
+        <view class="search_news_box">
+            <view class="search_news_item_box">
+                <text class="iconfont icon-sousuo4 icons_news"></text>
+                <input class="search_news_item_input" model:value="{{name}}" type="text" id="" placeholder="标题">
+                </input>
+            </view>
+            <view class="searchBtn" bind:tap="searhandler">搜索</view>
+        </view>
+
+
+
+
+
+
+    </view>
+    <view class="nodata">
+        ~没有更多了~
+    </view>
+</view>

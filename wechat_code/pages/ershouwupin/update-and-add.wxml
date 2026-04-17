@@ -1,0 +1,104 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">商品名称</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.shangpinmingcheng==true}}"  placeholder="商品名称" model:value="{{shangpinmingcheng}}" />
+</view>
+<view class="item-box"    bindtap="uploadwaiguan">
+<view   class="item-label">外观</view>
+<image  src="{{waiguanPath?waiguanPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label" >商品分类</view>
+<picker   class="down-item-picker"     bindchange="shangpinfenleiChange" value="{{shangpinfenleiIndex}}"  range="{{shangpinfenleiList}}">
+<view class="down-item-picker-text">
+{{shangpinfenleiIndex||shangpinfenleiIndex==0?shangpinfenleiList[shangpinfenleiIndex]:"请选择商品分类"}}
+</view>
+</picker>
+</view>
+<view class="item-box">
+<view class="item-label">品牌</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.pinpai==true}}"  placeholder="品牌" model:value="{{pinpai}}" />
+</view>
+<view class="item-box">
+<view class="item-label">新旧程度</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.xinjiuchengdu==true}}"  placeholder="新旧程度" model:value="{{xinjiuchengdu}}" />
+</view>
+<view class="item-box">
+<view class="item-label">原产厂家</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yuanchanchangjia==true}}"  placeholder="原产厂家" model:value="{{yuanchanchangjia}}" />
+</view>
+<view class="item-box">
+<view class="item-label">用途</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.yongtu==true}}"  placeholder="用途" model:value="{{yongtu}}" />
+</view>
+<view class="item-box">
+<view class="item-label">具体材质</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.juticaizhi==true}}"  placeholder="具体材质" model:value="{{juticaizhi}}" />
+</view>
+<view class="item-box">
+<view class="item-label">价格</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.price==true}}"  placeholder="价格" model:value="{{price}}" />
+</view>
+<view class="item-box">
+<view class="item-label">单限</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.onelimittimes==true}}"  placeholder="单限" model:value="{{onelimittimes}}" />
+</view>
+<view class="item-box">
+<view class="item-label">库存</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.alllimittimes==true}}"  placeholder="库存" model:value="{{alllimittimes}}" />
+</view>
+<view class="item-box">
+<view class="item-label">卖家账号</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.maijiazhanghao==true}}"  placeholder="卖家账号" model:value="{{maijiazhanghao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">卖家姓名</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.maijiaxingming==true}}"  placeholder="卖家姓名" model:value="{{maijiaxingming}}" />
+</view>
+<view class="item-box">
+<view class="item-label">收藏数</view>
+<input  class="item-input"
+
+type="text"  disabled="{{ro.storeupNumber==true}}"  placeholder="收藏数" model:value="{{storeupNumber}}" />
+</view>
+<view class="item-box"  >
+<view class="item-label">产品描述</view>
+<com-edit class="item_edit"> </com-edit>
+</view>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>
